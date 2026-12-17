@@ -6,7 +6,8 @@
 
 /* Logo */
 #kc-header-wrapper {
-    background-image: url(../images/roomies.png);
+    /* transparent WebP, light "THE" for the dark background (same file as the app) */
+    background-image: url(../images/roomies-logo-light.webp);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
