@@ -10,7 +10,7 @@
     background-image: url(../images/roomies-logo-light.webp);
     background-repeat: no-repeat;
     background-position: center;
-    background-size: cover;
+    background-size: contain; /* fit the whole logo; cover cropped the edges on narrow screens */
     font-size: 0;
     color: transparent;
     border-radius: 20px;
